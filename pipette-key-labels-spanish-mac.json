@@ -1,0 +1,29 @@
+{
+  "name": "Spanish ISO (Mac)",
+  "map": {
+    "KC_GRAVE": "ª\n\nº\n\\",
+    "KC_1": "!\n\n1\n|",
+    "KC_2": "\"\n\n2\n@",
+    "KC_3": "·\n\n3\n#",
+    "KC_4": "$\n\n4\n¢",
+    "KC_5": "%\n\n5\n∞",
+    "KC_6": "&\n\n6\n¬",
+    "KC_7": "/\n\n7\n÷",
+    "KC_8": "(\n\n8\n“",
+    "KC_9": ")\n\n9\n”",
+    "KC_0": "=\n\n0\n≠",
+    "KC_MINUS": "?\n\n'\n´",
+    "KC_EQUAL": "¿\n\n¡\n‚",
+    "KC_E": "E\n\n\n€",
+    "KC_LBRACKET": "^\n\n`\n[",
+    "KC_RBRACKET": "*\n\n+\n]",
+    "KC_SCOLON": "Ñ\n\n\n~",
+    "KC_QUOTE": "¨\n\n´\n{",
+    "KC_NONUS_HASH": "Ç\n\n\n}",
+    "KC_BSLASH": "Ç\n\n\n}",
+    "KC_NONUS_BSLASH": ">\n\n<\n≤",
+    "KC_COMMA": ";\n\n,\n„",
+    "KC_DOT": ":\n\n.\n…",
+    "KC_SLASH": "_\n\n-\n–"
+  }
+}
